@@ -1,0 +1,5 @@
+{
+  "name": "CineBoard AI",
+  "description": "A professional AI-powered storyboard generator. Upload references, define your vision, and generate 2x2 or 3x3 cinematic storyboard sheets with automatic panel slicing.",
+  "requestFramePermissions": []
+}
